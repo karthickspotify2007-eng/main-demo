@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IEEE PCS Madras Chapter - Empowering Communication Professionals Through Innovation, Leadership, and Excellence">
+    <meta name="keywords" content="IEEE, PCS, Madras, Chapter, Communication, Professionals">
+    <meta name="author" content="IEEE PCS Madras Chapter">
+    <meta name="theme-color" content="#00629B">
+
+    <title>IEEE PCS Madras Chapter - Professional Communication Society</title>
+
+    <!-- Preconnect to Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Google Fonts - Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Main Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader"></div>
+        <p>IEEE PCS Madras Chapter</p>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="navbar-container">
+            <!-- Logo -->
+            <div class="navbar-logo">
+                <img src="https://ieeemadras.org/assets/images/ieee_logo.png" alt="IEEE Logo" class="logo-img">
+                <span class="logo-text">IEEE PCS Madras</span>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active" data-section="home">
+                    <span>Home</span>
+                </a>
+                <a href="#vision" class="nav-link" data-section="vision">
+                    <span>Vision</span>
+                </a>
+                <a href="#mission" class="nav-link" data-section="mission">
+                    <span>Mission</span>
+                </a>
+                <a href="#activities" class="nav-link" data-section="activities">
+                    <span>Activities</span>
+                </a>
+                <a href="#photo-gallery" class="nav-link" data-section="photo-gallery">
+                    <span>Photo Gallery</span>
+                </a>
+                <a href="#video-gallery" class="nav-link" data-section="video-gallery">
+                    <span>Video Gallery</span>
+                </a>
+                <a href="#connect" class="nav-link" data-section="connect">
+                    <span>Connect</span>
+                </a>
+            </nav>
+
+            <!-- Hamburger Menu -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-background">
+                <div class="floating-blob blob-1"></div>
+                <div class="floating-blob blob-2"></div>
+                <div class="floating-blob blob-3"></div>
+                <svg class="floating-shapes" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+                    <defs>
+                        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#00629B;stop-opacity:0.1" />
+                            <stop offset="100%" style="stop-color:#00A99D;stop-opacity:0.1" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="100" cy="100" r="80" fill="url(#grad1)" opacity="0.5"></circle>
+                    <circle cx="1100" cy="500" r="120" fill="url(#grad1)" opacity="0.3"></circle>
+                </svg>
+            </div>
+
+            <div class="hero-content">
+                <h1 class="hero-title" data-aos="fade-up">
+                    IEEE PCS <span class="gradient-text">Madras Chapter</span>
+                </h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="100">
+                    Empowering Communication Professionals Through Innovation, Leadership, Collaboration, and Excellence
+                </p>
+
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="200">
+                    <button class="btn btn-primary" onclick="document.querySelector('#activities').scrollIntoView({behavior: 'smooth'})">
+                        <span>Explore Activities</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-secondary" onclick="document.querySelector('#connect').scrollIntoView({behavior: 'smooth'})">
+                        <span>Connect With Us</span>
+                        <i class="fas fa-envelope"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section-padding">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Why IEEE PCS Madras?</h2>
+                    <p>Building a strong community of communication professionals</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card" data-aos="fade-up" data-aos-delay="0">
+                        <div class="card-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Innovation</h3>
+                        <p>Pioneering new ideas and technologies in professional communication</p>
+                    </div>
+
+                    <div class="about-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3>Leadership</h3>
+                        <p>Developing leaders who drive excellence in the communication industry</p>
+                    </div>
+
+                    <div class="about-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Networking</h3>
+                        <p>Creating meaningful connections among professionals and students</p>
+                    </div>
+
+                    <div class="about-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h3>Communication</h3>
+                        <p>Fostering effective dialogue and knowledge sharing across disciplines</p>
+                    </div>
+
+                    <div class="about-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="card-icon">
+                            <i class="fas fa-microscope"></i>
+                        </div>
+                        <h3>Research</h3>
+                        <p>Advancing knowledge through collaborative research and innovation</p>
+                    </div>
+
+                    <div class="about-card" data-aos="fade-up" data-aos-delay="500">
+                        <div class="card-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Development</h3>
+                        <p>Nurturing the next generation of communication professionals</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Section -->
+        <section class="statistics section-padding">
+            <div class="stats-background">
+                <div class="floating-blob blob-4"></div>
+                <div class="floating-blob blob-5"></div>
+            </div>
+
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card" data-aos="fade-up">
+                        <div class="stat-number" data-target="1000">0</div>
+                        <span class="stat-label">Active Members</span>
+                    </div>
+
+                    <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="stat-number" data-target="150">0</div>
+                        <span class="stat-label">Events Organized</span>
+                    </div>
+
+                    <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="stat-number" data-target="75">0</div>
+                        <span class="stat-label">Technical Sessions</span>
+                    </div>
+
+                    <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="stat-number" data-target="30">0</div>
+                        <span class="stat-label">Student Branches</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vision Section -->
+        <section id="vision" class="vision section-padding">
+            <div class="container">
+                <div class="vision-content">
+                    <div class="vision-text" data-aos="fade-right">
+                        <span class="section-label">Our Vision</span>
+                        <h2>Shape the Future of Communication</h2>
+                        <p>
+                            To be a global leader in advancing professional standards and fostering innovation in communication engineering and technology. We envision a world where communication professionals are empowered with cutting-edge knowledge, ethical practices, and collaborative spirit to solve complex global challenges.
+                        </p>
+                        <p>
+                            Our vision extends beyond technology to create sustainable impact in society, bridging the gap between academia, industry, and professional practice.
+                        </p>
+                        <div class="vision-benefits">
+                            <div class="benefit-item">
+                                <i class="fas fa-check"></i>
+                                <span>Global Excellence</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-check"></i>
+                                <span>Innovation Leadership</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-check"></i>
+                                <span>Sustainable Impact</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="vision-illustration" data-aos="fade-left">
+                        <div class="illustration-placeholder">
+                            <i class="fas fa-rocket"></i>
+                            <p>Future Ready Communication Professionals</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission Section -->
+        <section id="mission" class="mission section-padding">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Our Mission</h2>
+                    <p>Core commitments that drive everything we do</p>
+                </div>
+
+                <div class="mission-grid">
+                    <div class="mission-card" data-aos="fade-up" data-aos-delay="0">
+                        <div class="mission-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>Knowledge Advancement</h3>
+                        <p>Promoting professional development and continuous learning in communication technologies and practices.</p>
+                    </div>
+
+                    <div class="mission-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="mission-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h3>Industry Collaboration</h3>
+                        <p>Building bridges between academia and industry to foster innovation and practical applications.</p>
+                    </div>
+
+                    <div class="mission-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="mission-icon">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <h3>Student Mentorship</h3>
+                        <p>Nurturing young talent and guiding the next generation of communication professionals.</p>
+                    </div>
+
+                    <div class="mission-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="mission-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3>Global Connectivity</h3>
+                        <p>Connecting professionals across regions and promoting international cooperation and knowledge exchange.</p>
+                    </div>
+
+                    <div class="mission-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="mission-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Ethical Standards</h3>
+                        <p>Promoting ethical practices and professional responsibility in all communication endeavors.</p>
+                    </div>
+
+                    <div class="mission-card" data-aos="fade-up" data-aos-delay="500">
+                        <div class="mission-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Excellence Pursuit</h3>
+                        <p>Striving for excellence in every initiative and setting benchmark standards for the profession.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Activities Section -->
+        <section id="activities" class="activities section-padding">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Our Activities</h2>
+                    <p>Diverse initiatives to foster growth and excellence</p>
+                </div>
+
+                <div class="activities-grid">
+                    <div class="activity-card" data-aos="fade-up" data-aos-delay="0">
+                        <div class="activity-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Workshops</h3>
+                        <p>Hands-on training sessions covering latest communication technologies and industry best practices.</p>
+                        <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="activity-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="activity-icon">
+                            <i class="fas fa-presentation"></i>
+                        </div>
+                        <h3>Seminars</h3>
+                        <p>Expert-led seminars discussing emerging trends and challenges in professional communication.</p>
+                        <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="activity-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="activity-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Hackathons</h3>
+                        <p>Innovation competitions where professionals and students collaborate on real-world problems.</p>
+                        <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="activity-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="activity-icon">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <h3>Industry Talks</h3>
+                        <p>Insights from industry leaders on career development and professional growth.</p>
+                        <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="activity-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="activity-icon">
+                            <i class="fas fa-chalkboard-user"></i>
+                        </div>
+                        <h3>Guest Lectures</h3>
+                        <p>Inspiring talks from distinguished professionals and thought leaders in communication domain.</p>
+                        <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="activity-card" data-aos="fade-up" data-aos-delay="500">
+                        <div class="activity-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Competitions</h3>
+                        <p>Engaging contests to showcase talents and recognize excellence among members.</p>
+                        <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="activity-card" data-aos="fade-up" data-aos-delay="600">
+                        <div class="activity-icon">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <h3>Research Forums</h3>
+                        <p>Collaborative platforms for presenting and discussing cutting-edge research findings.</p>
+                        <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="activity-card" data-aos="fade-up" data-aos-delay="700">
+                        <div class="activity-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Student Programs</h3>
+                        <p>Mentorship and development programs exclusively designed for student members.</p>
+                        <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="activity-card" data-aos="fade-up" data-aos-delay="800">
+                        <div class="activity-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Community Outreach</h3>
+                        <p>Initiatives to contribute to society and bridge the gap between technology and community.</p>
+                        <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Photo Gallery Section -->
+        <section id="photo-gallery" class="photo-gallery section-padding">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Photo Gallery</h2>
+                    <p>Moments from our events and activities</p>
+                </div>
+
+                <!-- Gallery Filter -->
+                <div class="gallery-filter" data-aos="fade-up">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="workshops">Workshops</button>
+                    <button class="filter-btn" data-filter="events">Events</button>
+                    <button class="filter-btn" data-filter="seminars">Seminars</button>
+                    <button class="filter-btn" data-filter="meetings">Meetings</button>
+                </div>
+
+                <!-- Masonry Gallery Grid -->
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="workshops" data-aos="fade-up">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=500&fit=crop" alt="Workshop 1" loading="lazy">
+                            <div class="gallery-overlay">
+                                <button class="gallery-btn" data-lightbox>
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="events" data-aos="fade-up">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=700&fit=crop" alt="Event 1" loading="lazy">
+                            <div class="gallery-overlay">
+                                <button class="gallery-btn" data-lightbox>
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="seminars" data-aos="fade-up">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=600&fit=crop" alt="Seminar 1" loading="lazy">
+                            <div class="gallery-overlay">
+                                <button class="gallery-btn" data-lightbox>
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="workshops" data-aos="fade-up">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=500&fit=crop" alt="Workshop 2" loading="lazy">
+                            <div class="gallery-overlay">
+                                <button class="gallery-btn" data-lightbox>
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="meetings" data-aos="fade-up">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=600&fit=crop" alt="Meeting 1" loading="lazy">
+                            <div class="gallery-overlay">
+                                <button class="gallery-btn" data-lightbox>
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="events" data-aos="fade-up">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=500&fit=crop" alt="Event 2" loading="lazy">
+                            <div class="gallery-overlay">
+                                <button class="gallery-btn" data-lightbox>
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="seminars" data-aos="fade-up">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=700&fit=crop" alt="Seminar 2" loading="lazy">
+                            <div class="gallery-overlay">
+                                <button class="gallery-btn" data-lightbox>
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="workshops" data-aos="fade-up">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=600&fit=crop" alt="Workshop 3" loading="lazy">
+                            <div class="gallery-overlay">
+                                <button class="gallery-btn" data-lightbox>
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="meetings" data-aos="fade-up">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=500&fit=crop" alt="Meeting 2" loading="lazy">
+                            <div class="gallery-overlay">
+                                <button class="gallery-btn" data-lightbox>
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal -->
+        <div class="lightbox-modal" id="lightboxModal">
+            <div class="lightbox-content">
+                <button class="lightbox-close" id="lightboxClose">
+                    <i class="fas fa-times"></i>
+                </button>
+                <button class="lightbox-nav lightbox-prev" id="lightboxPrev">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <img src="" alt="" id="lightboxImage" class="lightbox-image">
+                <button class="lightbox-nav lightbox-next" id="lightboxNext">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Video Gallery Section -->
+        <section id="video-gallery" class="video-gallery section-padding">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Video Gallery</h2>
+                    <p>Highlights and exclusive video content</p>
+                </div>
+
+                <div class="videos-grid">
+                    <div class="video-card" data-aos="fade-up" data-aos-delay="0">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="IEEE PCS Event 1" allowfullscreen="" loading="lazy"></iframe>
+                            <div class="play-overlay">
+                                <button class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3>IEEE PCS Workshop Series</h3>
+                            <p>Comprehensive workshop on latest communication technologies and industry practices.</p>
+                        </div>
+                    </div>
+
+                    <div class="video-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/jNQXAC9IVRw" title="IEEE PCS Event 2" allowfullscreen="" loading="lazy"></iframe>
+                            <div class="play-overlay">
+                                <button class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Industry Leaders Talk</h3>
+                            <p>Insights and experiences from leading professionals in the communication field.</p>
+                        </div>
+                    </div>
+
+                    <div class="video-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/BJ0FfYKyJpc" title="IEEE PCS Event 3" allowfullscreen="" loading="lazy"></iframe>
+                            <div class="play-overlay">
+                                <button class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Student Development Program</h3>
+                            <p>Mentorship program designed to nurture the next generation of professionals.</p>
+                        </div>
+                    </div>
+
+                    <div class="video-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/9bZkp7q19f0" title="IEEE PCS Event 4" allowfullscreen="" loading="lazy"></iframe>
+                            <div class="play-overlay">
+                                <button class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Research Forum Highlights</h3>
+                            <p>Showcasing cutting-edge research and innovative ideas from our community.</p>
+                        </div>
+                    </div>
+
+                    <div class="video-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/OPf0YbXqDm0" title="IEEE PCS Event 5" allowfullscreen="" loading="lazy"></iframe>
+                            <div class="play-overlay">
+                                <button class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Community Outreach Impact</h3>
+                            <p>Stories of positive change and societal impact from our community initiatives.</p>
+                        </div>
+                    </div>
+
+                    <div class="video-card" data-aos="fade-up" data-aos-delay="500">
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/V74l_zGVrEE" title="IEEE PCS Event 6" allowfullscreen="" loading="lazy"></iframe>
+                            <div class="play-overlay">
+                                <button class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Annual Gala Ceremony</h3>
+                            <p>Celebrating achievements and recognizing outstanding contributions of our members.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Connect Section -->
+        <section id="connect" class="connect section-padding">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Connect With Us</h2>
+                    <p>Get in touch and be part of our growing community</p>
+                </div>
+
+                <div class="connect-grid">
+                    <!-- Contact Information -->
+                    <div class="contact-info" data-aos="fade-right">
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h3>Email</h3>
+                            <a href="mailto:contact@ieepcsmadras.org">contact@ieepcsmadras.org</a>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <h3>Phone</h3>
+                            <a href="tel:+91-44-2257-1234">+91-44-2257-1234</a>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h3>Address</h3>
+                            <p>IEEE PCS Madras Chapter<br>Anna University Campus<br>Chennai, Tamil Nadu 600025</p>
+                        </div>
+
+                        <!-- Social Media Links -->
+                        <div class="social-links">
+                            <h4>Follow Us</h4>
+                            <div class="social-icons">
+                                <a href="#" class="social-icon" aria-label="LinkedIn">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a href="#" class="social-icon" aria-label="Instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="social-icon" aria-label="Facebook">
+                                    <i class="fab fa-facebook"></i>
+                                </a>
+                                <a href="#" class="social-icon" aria-label="Twitter">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="social-icon" aria-label="YouTube">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Map Placeholder -->
+                        <div class="map-placeholder">
+                            <i class="fas fa-map"></i>
+                            <p>Location Map</p>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form" data-aos="fade-left">
+                        <div class="form-glass">
+                            <form id="contactForm" novalidate>
+                                <div class="form-group">
+                                    <input
+                                        type="text"
+                                        id="name"
+                                        placeholder="Your Name"
+                                        required
+                                        class="form-input"
+                                    >
+                                    <span class="form-error" id="nameError"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <input
+                                        type="email"
+                                        id="email"
+                                        placeholder="Your Email"
+                                        required
+                                        class="form-input"
+                                    >
+                                    <span class="form-error" id="emailError"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <input
+                                        type="tel"
+                                        id="phone"
+                                        placeholder="Your Phone"
+                                        class="form-input"
+                                    >
+                                    <span class="form-error" id="phoneError"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <input
+                                        type="text"
+                                        id="subject"
+                                        placeholder="Subject"
+                                        required
+                                        class="form-input"
+                                    >
+                                    <span class="form-error" id="subjectError"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <textarea
+                                        id="message"
+                                        placeholder="Your Message"
+                                        rows="5"
+                                        required
+                                        class="form-input"
+                                    ></textarea>
+                                    <span class="form-error" id="messageError"></span>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary btn-submit">
+                                    <span>Send Message</span>
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </form>
+
+                            <!-- Success Message -->
+                            <div class="success-message" id="successMessage">
+                                <div class="success-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <h3>Thank You!</h3>
+                                <p>Your message has been received. We'll get back to you shortly.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-background">
+            <div class="floating-blob blob-6"></div>
+        </div>
+
+        <div class="footer-content">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Footer Logo -->
+                    <div class="footer-section" data-aos="fade-up">
+                        <div class="footer-logo">
+                            <img src="https://ieeemadras.org/assets/images/ieee_logo.png" alt="IEEE Logo">
+                            <h3>IEEE PCS Madras Chapter</h3>
+                        </div>
+                        <p>Building excellence in professional communication through innovation and collaboration.</p>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="footer-section" data-aos="fade-up" data-aos-delay="100">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#vision">Vision</a></li>
+                            <li><a href="#mission">Mission</a></li>
+                            <li><a href="#activities">Activities</a></li>
+                            <li><a href="#photo-gallery">Gallery</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Resources -->
+                    <div class="footer-section" data-aos="fade-up" data-aos-delay="200">
+                        <h4>Resources</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">IEEE Global</a></li>
+                            <li><a href="#">PCS Society</a></li>
+                            <li><a href="#">Membership</a></li>
+                            <li><a href="#">Events</a></li>
+                            <li><a href="#">Publications</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Newsletter -->
+                    <div class="footer-section" data-aos="fade-up" data-aos-delay="300">
+                        <h4>Newsletter</h4>
+                        <p>Subscribe to stay updated with our latest news and events.</p>
+                        <div class="newsletter-form">
+                            <input type="email" placeholder="Enter your email" class="newsletter-input">
+                            <button class="newsletter-btn">
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Bottom -->
+                <div class="footer-bottom">
+                    <div class="footer-bottom-left">
+                        <p>&copy; 2024 IEEE PCS Madras Chapter. All rights reserved.</p>
+                    </div>
+                    <div class="footer-bottom-center">
+                        <a href="#">Privacy Policy</a>
+                        <span>•</span>
+                        <a href="#">Terms of Service</a>
+                        <span>•</span>
+                        <a href="#">Contact</a>
+                    </div>
+                    <div class="footer-bottom-right">
+                        <div class="social-icons-footer">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript Files -->
+    <script src="js/animations.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
